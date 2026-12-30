@@ -13,7 +13,10 @@
       ],
       "devices": [
         "tv"
-      ]
+      ],
+      "links": {
+        "amazon": "amzn://apps/android?asin=B0HXXCKP81"
+      }
     }
   ]
 }
